@@ -1,0 +1,143 @@
+{
+  "schema_version": 2,
+  "dataset": "PXD076153",
+  "artifact": "PXD076153.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "import",
+      "recorded_at": "2027-01-02T16:00:37Z",
+      "actor": {
+        "kind": "pipeline",
+        "name": "bigbio-proteomics-sample-metadata",
+        "version": "main",
+        "role": "maintainer"
+      },
+      "sha256_before": null,
+      "sha256_after": "df9f67e9880c798027b1c7e3866f1b57188873c8400beec2e452dde3fae6b83d",
+      "note": "the published SDRF in bigbio datasets/PXD076153 on upstream main, before the clinical-metadata template was declared"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T16:00:37Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "df9f67e9880c798027b1c7e3866f1b57188873c8400beec2e452dde3fae6b83d",
+      "sha256_after": "f413ab198566d9223fbbbcb2839e60b5a74de29020dd179cc5c1ebb318e3eaea",
+      "evidence_sha256": "f39a9f3c619ba9957092b95ad29cc2f0d698052ca5902ba8a6053c5a731fec3b",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 32,
+        "runs": [
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S25_C1_1_829.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S26_C2_1_830.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S27_C3_1_831.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S28_C4_1_832.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S9_A9_1_813.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S10_A10_1_814.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S11_A11_1_815.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S12_A12_1_816.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S29_C5_1_833.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S30_C6_1_834.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S31_C7_1_835.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S32_C8_1_836.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S13_B1_1_817.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S14_B2_1_818.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S15_B3_1_819.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S16_B4_1_820.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S17_B5_1_821.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S18_B6_1_822.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S19_B7_1_823.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S20_B8_1_824.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S1_A1_1_805.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S2_A2_1_806.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S3_A3_1_807.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S4_A4_1_808.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S21_B9_1_825.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S22_B10_1_826.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S23_B11_1_827.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S24_B12_1_828.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S5_A5_1_809.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S6_A6_1_810.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S7_A7_1_811.d.zip",
+          "20211028_TIMS5_PRInLC1_PRI_P0067_R0236_60min_DIA_S8_A8_1_812.d.zip"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 4,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "template-clinical-metadata"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 4,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 32,
+            "reason": {
+              "claim": "template-clinical-metadata"
+            }
+          }
+        ]
+      },
+      "note": "declare clinical-metadata v1.0.0 template (new 5th comment[sdrf template] column) because characteristics[compound], characteristics[dose] and characteristics[genetic modification] are licensed only by clinical-metadata; no values changed"
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T16:08:23Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "f413ab198566d9223fbbbcb2839e60b5a74de29020dd179cc5c1ebb318e3eaea",
+      "sha256_after": "f413ab198566d9223fbbbcb2839e60b5a74de29020dd179cc5c1ebb318e3eaea",
+      "evidence_sha256": "f39a9f3c619ba9957092b95ad29cc2f0d698052ca5902ba8a6053c5a731fec3b",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "0f6de83a1160bf234e70ce0305d560bdfd855503c87ffc43b43e19d8f7e7ecc2",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "ontology",
+            "location": "characteristics[compound], characteristics[genetic modification], characteristics[dose], characteristics[treatment] (all rows)",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "spec",
+            "location": "characteristics[time], factor value[time]",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "spec",
+            "location": "comment[sdrf version], comment[sdrf template]",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

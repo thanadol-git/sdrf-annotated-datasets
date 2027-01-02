@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "artifact": "PXD076153.sdrf.tsv",
+  "dataset": "PXD076153",
+  "sources": [
+    {
+      "id": "sdrf-terms-tsv",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/TERMS.tsv"
+    },
+    {
+      "id": "sdrf-templates-clinical-metadata-1.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/tree/master/sdrf-proteomics/sdrf-templates/clinical-metadata/1.0.0"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-clinical-metadata",
+      "location": "comment[sdrf template] (5th occurrence), all 32 rows",
+      "value": "NT=clinical-metadata;VV=v1.0.0",
+      "source_ids": [
+        "sdrf-terms-tsv",
+        "sdrf-templates-clinical-metadata-1.0.0"
+      ],
+      "evidence": "TERMS.tsv lists characteristics[compound], characteristics[dose] and characteristics[genetic modification] with usage clinical-metadata only; the file declares ms-proteomics, human, cell-lines and dia-acquisition, none of which licenses these columns. The clinical-metadata 1.0.0 template's only required column, characteristics[disease], is present (osteosarcoma)."
+    }
+  ],
+  "artifact_sha256": "f413ab198566d9223fbbbcb2839e60b5a74de29020dd179cc5c1ebb318e3eaea"
+}
