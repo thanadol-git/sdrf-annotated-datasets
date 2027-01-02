@@ -1,0 +1,126 @@
+{
+  "schema_version": 2,
+  "dataset": "PXD074506",
+  "artifact": "PXD074506.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "import",
+      "recorded_at": "2027-01-02T16:00:59Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": null,
+      "sha256_after": "ee86f4e20533fa7056dd7544585ca2cb44bababa3a3dcee2a33e558c7dbdecd9",
+      "note": "the published BigBio SDRF (datasets/PXD074506 on upstream main), imported unchanged"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T16:00:59Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "ee86f4e20533fa7056dd7544585ca2cb44bababa3a3dcee2a33e558c7dbdecd9",
+      "sha256_after": "0b19f7c2a805a8a936ac38cf96e20b8fc1ca0e438d62430487c3a99ea3ae026c",
+      "evidence_sha256": "dd3d3518f73f663dab8e5c735bfc1f14c4120280ce30076b30a04c4ba8fc5023",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 8,
+        "runs": [
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_8.raw",
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_7.raw",
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_6.raw",
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_5.raw",
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_4.raw",
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_3.raw",
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_2.raw",
+          "20240509_MK_EVO_MVL_FAIMS_1CV_Aurora15_58min_1478_DIA_500ng_1.raw"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 3,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "clinical-template"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 3,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 8,
+            "reason": {
+              "claim": "clinical-template"
+            }
+          }
+        ]
+      },
+      "note": "declare the clinical-metadata template that TERMS.tsv requires for characteristics[phenotype]; no values changed"
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T16:10:44Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "0b19f7c2a805a8a936ac38cf96e20b8fc1ca0e438d62430487c3a99ea3ae026c",
+      "sha256_after": "0b19f7c2a805a8a936ac38cf96e20b8fc1ca0e438d62430487c3a99ea3ae026c",
+      "evidence_sha256": "dd3d3518f73f663dab8e5c735bfc1f14c4120280ce30076b30a04c4ba8fc5023",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "2406067ec42bc20fe5be0f5149d883f772696b579c162721292556a7f95e9dc7",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "pre-existing",
+            "location": "comment[instrument], all rows",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "pre-existing",
+            "location": "comment[cleavage agent details], all rows",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "pre-existing",
+            "location": "comment[modification parameters] (absent)",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "pre-existing",
+            "location": "characteristics[disease], all rows",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}
