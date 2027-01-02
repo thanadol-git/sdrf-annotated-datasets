@@ -212,6 +212,99 @@
         ]
       },
       "note": "Round 2 PASS (0 blocker, 0 important, 2 minor — all R1 1:0-1:3 fixed); model unknown: runtime does not report exact model ID (pro subagent tier)"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T15:40:38Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotator",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "fdb9c69a0f98f0066838bd784c84c34bf7d1c174674d6335645a75801fda9985",
+      "sha256_after": "480c0da440c303c025e61cb103fa50515ea8ea2173fd4b07df198624ceed1c1c",
+      "evidence_sha256": "88f1bb69d14807c56950a03fe33367f22ca44be8f3e9492e9208615fb6c08b3b",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 100,
+        "runs": [
+          "Lumos_191206_23.raw",
+          "Lumos_191206_24.raw",
+          "Lumos_191206_25.raw",
+          "Lumos_191206_26.raw",
+          "Lumos_191206_27.raw",
+          "Lumos_191206_28.raw",
+          "Lumos_191206_29.raw",
+          "Lumos_191206_30.raw",
+          "Lumos_191206_31.raw",
+          "Lumos_191206_32.raw"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "clinical-template-declaration"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 100,
+            "reason": {
+              "claim": "clinical-template-declaration"
+            }
+          }
+        ]
+      },
+      "note": "declare the clinical-metadata template (NT=clinical-metadata;VV=v1.0.0) in a second comment[sdrf template] column: characteristics[dose] (ertapenem concentration) is licensed only by clinical-metadata per TERMS.tsv; required characteristics[disease] already present; no values change"
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T15:50:31Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "480c0da440c303c025e61cb103fa50515ea8ea2173fd4b07df198624ceed1c1c",
+      "sha256_after": "480c0da440c303c025e61cb103fa50515ea8ea2173fd4b07df198624ceed1c1c",
+      "evidence_sha256": "88f1bb69d14807c56950a03fe33367f22ca44be8f3e9492e9208615fb6c08b3b",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "a1dff0cd18a9f90a7313cea01d114bb04bbd44b18d33bc084af834169dab52b0",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "repository-hygiene",
+            "location": "annotations/PXD061842.BLOCKED.md",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "spec",
+            "location": "column characteristics[strain] (col 15), all rows",
+            "resolution": "open"
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD061842/PXD061842.sdrf.tsv",
-  "artifact_sha256": "fdb9c69a0f98f0066838bd784c84c34bf7d1c174674d6335645a75801fda9985",
+  "artifact_sha256": "480c0da440c303c025e61cb103fa50515ea8ea2173fd4b07df198624ceed1c1c",
   "dataset": "PXD061842",
   "sources": [
     {
@@ -105,6 +105,16 @@
       "kind": "raw-file",
       "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/10/PXD061842/Lumos_191206_32.raw",
       "note": "Thermo RAW binary header (bytes 0-262143; plus 786432-2621439 on 23.raw) read via HTTP range request for Lumos_191206_32.raw."
+    },
+    {
+      "id": "sdrf-spec-terms-tsv",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/TERMS.tsv"
+    },
+    {
+      "id": "sdrf-templates-clinical-metadata-1.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/clinical-metadata/1.0.0"
     }
   ],
   "analyses": [
@@ -6674,6 +6684,16 @@
         ],
         "basis": "direct"
       }
+    },
+    {
+      "id": "clinical-template-declaration",
+      "location": "comment[sdrf template] (second occurrence)",
+      "value": "NT=clinical-metadata;VV=v1.0.0",
+      "source_ids": [
+        "sdrf-spec-terms-tsv",
+        "sdrf-templates-clinical-metadata-1.0.0"
+      ],
+      "evidence": "TERMS.tsv licenses characteristics[dose] only through the clinical-metadata template (usage column: clinical-metadata). The file uses it for the ertapenem concentration applied to the Klebsiella pneumoniae CCUG 70747 cultures (0, 7.8, 15.625 ug/mL; matching the template's 'dose or concentration of compound treatment' definition and its ug/mL unit list) but declared only ms-proteomics, so the template that defines the column is declared. Its only required column, characteristics[disease], is already present ('not applicable' for a host-free bacterial culture). No cell values change."
     }
   ],
   "unavailable": [
