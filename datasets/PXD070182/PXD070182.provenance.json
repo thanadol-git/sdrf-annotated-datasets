@@ -354,6 +354,199 @@
         "input_tokens": 3064039,
         "output_tokens": 38180
       }
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T15:39:23Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-producer",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "b2f375e98f32d7fba765ab86423b8d64da86974518f8c254a58a0c6695b5082e",
+      "sha256_after": "572cae2bb59a8ded9d7f253555d4fa447f2ca986829ee9e7be12f47abee0247f",
+      "evidence_sha256": "08a36936fec8bfd4b5e647959393cd4b55d2ba07499c9eac7034099eed58ef84",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 96,
+        "runs": [
+          "5_Slot1-01_1_368.tar.gz",
+          "7_Slot1-03_1_370.tar.gz",
+          "8_Slot1-04_1_371.tar.gz",
+          "6_Slot1-02_1_369.tar.gz",
+          "17_Slot1-05_1_372.tar.gz",
+          "19_Slot1-06_1_373.tar.gz",
+          "20_Slot1-07_1_374.tar.gz",
+          "22_Slot1-08_1_375.tar.gz",
+          "29_Slot1-09_1_376.tar.gz",
+          "31_Slot1-10_1_377.tar.gz",
+          "34_Slot1-11_1_378.tar.gz",
+          "35_Slot1-12_1_379.tar.gz",
+          "77_Slot1-25_1_396.tar.gz",
+          "78_Slot1-26_1_397.tar.gz",
+          "79_Slot1-27_1_398.tar.gz",
+          "80_Slot1-28_1_399.tar.gz",
+          "89_Slot1-29_1_400.tar.gz",
+          "91_Slot1-30_1_401.tar.gz",
+          "92_Slot1-31_1_402.tar.gz",
+          "94_Slot1-32_1_403.tar.gz",
+          "101_Slot1-33_1_404.tar.gz",
+          "103_Slot1-34_1_405.tar.gz",
+          "106_Slot1-35_1_406.tar.gz",
+          "107_Slot1-36_1_407.tar.gz",
+          "149_Slot1-49_1_469.tar.gz",
+          "150_Slot1-50_1_421.tar.gz",
+          "151_Slot1-51_1_422.tar.gz",
+          "152_Slot1-52_1_423.tar.gz",
+          "161_Slot1-53_1_424.tar.gz",
+          "163_Slot1-54_1_425.tar.gz",
+          "164_Slot1-55_1_426.tar.gz",
+          "166_Slot1-56_1_427.tar.gz",
+          "173_Slot1-57_1_428.tar.gz",
+          "175_Slot1-58_1_429.tar.gz",
+          "178_Slot1-59_1_430.tar.gz",
+          "179_Slot1-60_1_431.tar.gz",
+          "221_Slot1-73_1_470.tar.gz",
+          "222_Slot1-74_1_446.tar.gz",
+          "223_Slot1-75_1_447.tar.gz",
+          "224_Slot1-76_1_448.tar.gz",
+          "233_Slot1-77_1_449.tar.gz",
+          "235_Slot1-78_1_450.tar.gz",
+          "236_Slot1-79_1_451.tar.gz",
+          "238_Slot1-80_1_452.tar.gz",
+          "245_Slot1-81_1_453.tar.gz",
+          "247_Slot1-82_1_454.tar.gz",
+          "250_Slot1-83_1_455.tar.gz",
+          "251_Slot1-84_1_456.tar.gz",
+          "41_Slot1-13_1_380.tar.gz",
+          "42_Slot1-14_1_381.tar.gz",
+          "43_Slot1-15_1_382.tar.gz",
+          "44_Slot1-16_1_383.tar.gz",
+          "54_Slot1-17_1_384.tar.gz",
+          "55_Slot1-18_1_385.tar.gz",
+          "56_Slot1-19_1_386.tar.gz",
+          "57_Slot1-20_1_387.tar.gz",
+          "65_Slot1-21_1_388.tar.gz",
+          "66_Slot1-22_1_389.tar.gz",
+          "67_Slot1-23_1_390.tar.gz",
+          "69_Slot1-24_1_395.tar.gz",
+          "113_Slot1-37_1_408.tar.gz",
+          "114_Slot1-38_1_409.tar.gz",
+          "115_Slot1-39_1_410.tar.gz",
+          "116_Slot1-40_1_411.tar.gz",
+          "126_Slot1-41_1_412.tar.gz",
+          "127_Slot1-42_1_413.tar.gz",
+          "128_Slot1-43_1_414.tar.gz",
+          "129_Slot1-44_1_415.tar.gz",
+          "137_Slot1-45_1_416.tar.gz",
+          "138_Slot1-46_1_417.tar.gz",
+          "139_Slot1-47_1_418.tar.gz",
+          "141_Slot1-48_1_419.tar.gz",
+          "185_Slot1-61_1_432.tar.gz",
+          "186_Slot1-62_1_433.tar.gz",
+          "187_Slot1-63_1_434.tar.gz",
+          "188_Slot1-64_1_435.tar.gz",
+          "198_Slot1-65_1_436.tar.gz",
+          "199_Slot1-66_1_437.tar.gz",
+          "200_Slot1-67_1_438.tar.gz",
+          "201_Slot1-68_1_439.tar.gz",
+          "109_Slot1-69_1_440.tar.gz",
+          "210_Slot1-70_1_441.tar.gz",
+          "211_Slot1-71_1_442.tar.gz",
+          "213_Slot1-72_1_443.tar.gz",
+          "257_Slot1-85_1_457.tar.gz",
+          "258_Slot1-86_1_458.tar.gz",
+          "259_Slot1-87_1_459.tar.gz",
+          "260_Slot1-88_1_460.tar.gz",
+          "270_Slot1-89_1_461.tar.gz",
+          "271_Slot1-90_1_462.tar.gz",
+          "272_Slot1-91_1_463.tar.gz",
+          "273_Slot1-92_1_464.tar.gz",
+          "281_Slot1-93_1_465.tar.gz",
+          "282_Slot1-94_1_466.tar.gz",
+          "283_Slot1-95_1_467.tar.gz",
+          "285_Slot1-96_1_468.tar.gz"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "template-clinical",
+              "note": "declare clinical-metadata v1.0.0 because characteristics[exposure duration] is licensed only by that template (audit clinical_columns_without_template); no other value changed"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 96,
+            "reason": {
+              "claim": "template-clinical",
+              "note": "declare clinical-metadata v1.0.0 because characteristics[exposure duration] is licensed only by that template (audit clinical_columns_without_template); no other value changed"
+            }
+          }
+        ]
+      },
+      "note": "Declare the clinical-metadata template for characteristics[exposure duration]."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T15:47:36Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "572cae2bb59a8ded9d7f253555d4fa447f2ca986829ee9e7be12f47abee0247f",
+      "sha256_after": "572cae2bb59a8ded9d7f253555d4fa447f2ca986829ee9e7be12f47abee0247f",
+      "evidence_sha256": "08a36936fec8bfd4b5e647959393cd4b55d2ba07499c9eac7034099eed58ef84",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "c49a03ee6318b267d63cfb15782d35745b52973308c5395d77595ea8a5bde313",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "semantics",
+            "location": "characteristics[exposure duration] (column 12)",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "provenance",
+            "location": "characteristics[exposure duration] rows 1-96",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "repository",
+            "location": "annotations/PXD070182.BLOCKED.md",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "spec",
+            "location": "characteristics[diet], characteristics[gut compartment], characteristics[sample material], factor value[diet]",
+            "resolution": "open"
+          }
+        ]
+      }
     }
   ]
 }

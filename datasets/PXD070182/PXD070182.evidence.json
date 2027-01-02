@@ -494,6 +494,15 @@
       "evidence": "Latest released template versions."
     },
     {
+      "id": "template-clinical",
+      "location": "comment[sdrf template] (third occurrence) rows 1-96",
+      "value": "NT=clinical-metadata;VV=v1.0.0",
+      "source_ids": [
+        "spec"
+      ],
+      "evidence": "TERMS.tsv licenses characteristics[exposure duration] only via the clinical-metadata template (usage column: clinical-metadata). The file records 37 day of feeding on the test diets (Methods 2.2), so the template is declared; clinical-metadata 1.0.0 requires characteristics[disease], which is present (not available). No other value changes."
+    },
+    {
       "location": "comment[sdrf annotation tool] rows 1-96",
       "value": "sdrf-skills v0.3.0",
       "source_ids": [
@@ -524,5 +533,5 @@
       ]
     }
   ],
-  "artifact_sha256": "b2f375e98f32d7fba765ab86423b8d64da86974518f8c254a58a0c6695b5082e"
+  "artifact_sha256": "572cae2bb59a8ded9d7f253555d4fa447f2ca986829ee9e7be12f47abee0247f"
 }
