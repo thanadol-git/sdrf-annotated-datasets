@@ -1,0 +1,138 @@
+{
+  "schema_version": 2,
+  "dataset": "PXD068387",
+  "artifact": "PXD068387.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "import",
+      "recorded_at": "2027-01-02T15:38:56Z",
+      "actor": {
+        "kind": "pipeline",
+        "name": "bigbio-datasets-main",
+        "role": "maintainer"
+      },
+      "sha256_before": null,
+      "sha256_after": "83d420012e0cd7326b81897657bbf00da1692af58408cff2b457c28da176797a",
+      "note": "the published SDRF in bigbio/proteomics-metadata-standard datasets/PXD068387 (upstream main)"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T15:38:57Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "83d420012e0cd7326b81897657bbf00da1692af58408cff2b457c28da176797a",
+      "sha256_after": "790f9c4ab77febb3b689761748bfe222e5c132333829d06bb5ad3435a788d268",
+      "evidence_sha256": "2923d337b2b1c737996527bf7e22547ecc08ca44de7e1b9c42870c5a524c3beb",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 22,
+        "runs": [
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S1_Y-A1_1_6357.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S2_Y-A2_1_6358.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S3_Y-A3_1_6359.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S4_Y-A4_1_6360.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S5_Y-A5_1_6361.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S6_Y-A6_1_6362.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S7_Y-A7_1_6363.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S8_Y-A8_1_6364.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S9_Y-A9_1_6365.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S10_Y-A10_1_6366.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S11_Y-A11_1_6367.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S12_Y-A12_1_6368.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S13_Y-B1_1_6372.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S14_Y-B2_1_6373.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S15_Y-B3_1_6374.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S16_Y-B4_1_6375.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S17_Y-B5_1_6376.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S18_Y-B6_1_6377.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S19_Y-B7_1_6378.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S20_Y-B8_1_6379.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S21_Y-B9_1_6380.d",
+          "20240301_PRI_TIMS7_NEO4_Aurora25cm_X1529_P298_R1103_DIA_101min_S22_Y-B10_1_6381.d"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "clinical-metadata-template"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 22,
+            "reason": {
+              "claim": "clinical-metadata-template"
+            }
+          }
+        ]
+      },
+      "note": "declare the clinical-metadata template that TERMS.tsv requires for the clinical-only columns characteristics[compound] and characteristics[genotype] already present; no values changed"
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T15:45:58Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "790f9c4ab77febb3b689761748bfe222e5c132333829d06bb5ad3435a788d268",
+      "sha256_after": "790f9c4ab77febb3b689761748bfe222e5c132333829d06bb5ad3435a788d268",
+      "evidence_sha256": "2923d337b2b1c737996527bf7e22547ecc08ca44de7e1b9c42870c5a524c3beb",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "27fac5676024fb0ab00ac7aeeda563c37df4fe1a0ce7863989f7b9a484839b5d",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "ontology",
+            "location": "characteristics[compound] rows with 'vehicle' (S1-S6, S12-S17)",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "source_evidence",
+            "location": "characteristics[sex], characteristics[strain or breed], characteristics[age], characteristics[developmental stage] (all rows)",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "spec_compliance",
+            "location": "characteristics[age] column",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "source_evidence",
+            "location": "comment[modification parameters]",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

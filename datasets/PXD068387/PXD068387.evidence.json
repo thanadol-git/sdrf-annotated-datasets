@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "artifact": "PXD068387.sdrf.tsv",
+  "dataset": "PXD068387",
+  "sources": [
+    {
+      "id": "sdrf-terms-tsv",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/TERMS.tsv"
+    },
+    {
+      "id": "sdrf-templates-clinical-metadata-1.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/tree/master/sdrf-proteomics/sdrf-templates/clinical-metadata/1.0.0"
+    }
+  ],
+  "claims": [
+    {
+      "id": "clinical-metadata-template",
+      "location": "comment[sdrf template]",
+      "value": "NT=clinical-metadata;VV=v1.0.0",
+      "source_ids": [
+        "sdrf-terms-tsv",
+        "sdrf-templates-clinical-metadata-1.0.0"
+      ],
+      "evidence": "TERMS.tsv lists characteristics[compound] only under clinical-metadata, and characteristics[genotype] only under single-cell, invertebrates and clinical-metadata; the file (ms-proteomics + vertebrates) uses both, so it must declare clinical-metadata v1.0.0, whose only required column, characteristics[disease], is already present."
+    }
+  ],
+  "artifact_sha256": "790f9c4ab77febb3b689761748bfe222e5c132333829d06bb5ad3435a788d268"
+}
