@@ -1,0 +1,152 @@
+{
+  "schema_version": 2,
+  "dataset": "PXD064619",
+  "artifact": "PXD064619.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "import",
+      "recorded_at": "2027-01-02T15:40:03Z",
+      "actor": {
+        "kind": "pipeline",
+        "name": "bigbio-datasets-main",
+        "role": "maintainer"
+      },
+      "sha256_before": null,
+      "sha256_after": "bdac7f9ce5f95b264b8d21b991e8cd323ab9d06ec42edb0d2aaffb235158bbc6",
+      "note": "the published SDRF in bigbio/proteomics-metadata-standard datasets/PXD064619 (upstream main)"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T15:40:10Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "bdac7f9ce5f95b264b8d21b991e8cd323ab9d06ec42edb0d2aaffb235158bbc6",
+      "sha256_after": "171020bf8c4155c60ffbdb27418072c7593b9dfd25a4c9aab9f2712e5ecaeb17",
+      "evidence_sha256": "d6564402a3aaca9dea284cacc84377ca9861f7acbc1a4e990c09088a06de0ca3",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 48,
+        "runs": [
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_DMSO-6h_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_DMSO-6h_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_DMSO-6h_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-180min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-180min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-180min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-360min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-360min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-360min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-90min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-90min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_C1ORF109-dTAG_V1-50nM-90min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_DMSO-6h_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_DMSO-6h_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_DMSO-6h_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-180min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-180min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-180min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-360min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-360min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-360min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-90min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-90min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_CINP-dTAG_V1-50nM-90min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_DMSO-6h_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_DMSO-6h_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_DMSO-6h_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-180min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-180min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-180min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-360min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-360min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-360min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-90min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-90min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5-dTAG_V1-50nM-90min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_DMSO-6h_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_DMSO-6h_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_DMSO-6h_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-180min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-180min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-180min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-360min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-360min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-360min_Exp3.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-90min_Exp1.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-90min_Exp2.raw",
+          "20240524_AST6_VanNeoMLN_JW_SA_DIA_HCT116_SPATA5L1-dTAG_V1-50nM-90min_Exp3.raw"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 3,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "clinical-metadata-template"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 3,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 48,
+            "reason": {
+              "claim": "clinical-metadata-template"
+            }
+          }
+        ]
+      },
+      "note": "Declare clinical-metadata v1.0.0 (audit clinical_columns_without_template: compound, genotype are licensed only by clinical-metadata among the declared templates); one comment[sdrf template] column added after the existing three; no values changed."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T15:46:34Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "171020bf8c4155c60ffbdb27418072c7593b9dfd25a4c9aab9f2712e5ecaeb17",
+      "sha256_after": "171020bf8c4155c60ffbdb27418072c7593b9dfd25a4c9aab9f2712e5ecaeb17",
+      "evidence_sha256": "d6564402a3aaca9dea284cacc84377ca9861f7acbc1a4e990c09088a06de0ca3",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "15514555a8b53387cdb76d25345eb846125876239552bb5fd14509d10eb2699b",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "design",
+            "location": "factor value[compound], factor value[time]",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "spec_compliance",
+            "location": "comment[sdrf template]",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}
