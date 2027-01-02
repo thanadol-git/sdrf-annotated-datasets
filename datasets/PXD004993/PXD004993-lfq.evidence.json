@@ -7,6 +7,16 @@
       "id": "sdrf-templates-ms-proteomics-2.0.0",
       "kind": "specification",
       "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "sdrf-terms-tsv",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-metadata-standard/blob/master/sdrf-proteomics/TERMS.tsv (phenotype: usage clinical-metadata only, EFO:0000651)"
+    },
+    {
+      "id": "raw-headers",
+      "kind": "raw-file",
+      "location": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2018/01/PXD004993/Velos_120203_01.raw (Xcalibur header sample name; Velos_120203_02/03 are the same standard per the published source name and sample type)"
     }
   ],
   "claims": [
@@ -18,7 +28,20 @@
         "sdrf-templates-ms-proteomics-2.0.0"
       ],
       "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    },
+    {
+      "id": "qc-phenotype-column-dropped",
+      "location": "characteristics[phenotype] (published column 9) rows 1-3: column removed",
+      "value": "column removed",
+      "source_ids": [
+        "sdrf-terms-tsv",
+        "raw-headers"
+      ],
+      "evidence": "The three runs are injections of a commercial MassPrep digest instrument standard; the RAW header sample name is 'MassPrep5 Std 10 fmol/ul 120120'. The published characteristics[phenotype] cell held the free-text label 'instrument QC standard (RAW sample name: MassPrep5 Std 10 fmol/ul 120120)', which is not an observable trait. TERMS.tsv licenses phenotype only through clinical-metadata, and the value fails that template's PATO/EFO check, so declaring clinical-metadata would be wrong. The column is dropped: source name (MassPrep5_standard_QC) and characteristics[sample type] = quality control sample already identify the runs as QC. No other cell changes."
     }
   ],
-  "artifact_sha256": "036c991e3e7c35c46ad71a45a4c88dd4228c6bc761ecf6937a89f44ec4044426"
+  "artifact_sha256": "a4ae96767f160805e23614dd1847fe23359294c9bd411d675c9072866e79c3d4",
+  "limitations": [
+    "The dropped cell's RAW label 'MassPrep5 Std 10 fmol/ul 120120' (MassPrep standard, 10 fmol/ul) is no longer in the SDRF; it is kept here and in the provenance note. The exact MassPrep product (protein mix composition) is not stated in PRIDE or the paper."
+  ]
 }
