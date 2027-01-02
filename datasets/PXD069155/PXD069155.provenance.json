@@ -1,0 +1,1112 @@
+{
+  "schema_version": 2,
+  "dataset": "PXD069155",
+  "artifact": "PXD069155.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "import",
+      "recorded_at": "2027-01-02T15:41:48Z",
+      "actor": {
+        "kind": "pipeline",
+        "name": "bigbio-datasets-main",
+        "role": "maintainer"
+      },
+      "sha256_before": null,
+      "sha256_after": "09be06c858c6840038ef8fda83a9b1bf8b7381c614e2fa0f5f67faf41303606c",
+      "note": "the published SDRF on bigbio/proteomics-sample-metadata main (datasets/PXD069155)"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T15:41:48Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "09be06c858c6840038ef8fda83a9b1bf8b7381c614e2fa0f5f67faf41303606c",
+      "sha256_after": "13c6d5b806fb55639e959a49b09912910bc6ff0826315092f51475716bc137b9",
+      "evidence_sha256": "4f524eaefb30d06c0a94c3903ca7bc2035ac85e16a1b4b40f94cecb3ee17e2c9",
+      "changes": {
+        "columns": [
+          "characteristics[sequence variant]",
+          "characteristics[treatment]",
+          "factor value[sequence variant]",
+          "factor value[treatment]",
+          "characteristics[genetic modification]",
+          "characteristics[compound]",
+          "factor value[genetic modification]",
+          "factor value[compound]"
+        ],
+        "cells_changed": 480,
+        "runs": [
+          "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+          "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+          "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+          "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+          "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+          "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+          "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+          "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+          "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+          "GFAP_C294S_control_GA7_01_26568.d.zip",
+          "GFAP_C294S_control_GA8_01_26569.d.zip",
+          "GFAP_C294S_control_GB1_01_26570.d.zip",
+          "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+          "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+          "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+          "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+          "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+          "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+          "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+          "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+          "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+          "GFAP_E373K_control_GD1_01_26592.d.zip",
+          "GFAP_E373K_control_GD2_01_26593.d.zip",
+          "GFAP_E373K_control_GD3_01_26594.d.zip",
+          "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+          "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+          "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+          "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+          "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+          "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+          "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+          "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+          "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+          "GFAP_R239C_control_GB5_01_26576.d.zip",
+          "GFAP_R239C_control_GB6_01_26577.d.zip",
+          "GFAP_R239C_control_GB7_01_26578.d.zip",
+          "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+          "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+          "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+          "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+          "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+          "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+          "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+          "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+          "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+          "GFAP_R79C_control_GC3_01_26584.d.zip",
+          "GFAP_R79C_control_GC4_01_26585.d.zip",
+          "GFAP_R79C_control_GC5_01_26586.d.zip",
+          "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+          "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+          "GFAP_WT_H2O2_GA6_01_26566.d.zip",
+          "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+          "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+          "GFAP_WT_HOCl_GE1_01_26604.d.zip",
+          "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+          "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+          "GFAP_WT_ONOOH_GE4_01_26608.d.zip",
+          "GFAP_WT_control_GA1_01_26560.d.zip",
+          "GFAP_WT_control_GA2_01_26561.d.zip",
+          "GFAP_WT_control_GA3_01_26562.d.zip"
+        ],
+        "values": [
+          {
+            "column": "characteristics[sequence variant]",
+            "header": true,
+            "from": null,
+            "to": "characteristics[sequence variant]",
+            "cells": 0,
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[sequence variant]",
+            "from": null,
+            "to": "GFAP p.C294S",
+            "cells": 12,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[sequence variant]",
+            "from": null,
+            "to": "GFAP p.E373K",
+            "cells": 12,
+            "runs": [
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[sequence variant]",
+            "from": null,
+            "to": "GFAP p.R239C",
+            "cells": 12,
+            "runs": [
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[sequence variant]",
+            "from": null,
+            "to": "GFAP p.R79C",
+            "cells": 12,
+            "runs": [
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[sequence variant]",
+            "from": null,
+            "to": "GFAP wild type",
+            "cells": 12,
+            "runs": [
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[treatment]",
+            "header": true,
+            "from": null,
+            "to": "characteristics[treatment]",
+            "cells": 0,
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[treatment]",
+            "from": null,
+            "to": "H2O (control), 30 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[treatment]",
+            "from": null,
+            "to": "hydrogen peroxide 1 mM, 30 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[treatment]",
+            "from": null,
+            "to": "hypochlorous acid 50 uM, 15 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[treatment]",
+            "from": null,
+            "to": "peroxynitrous acid 0.5 mM, 15 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[sequence variant]",
+            "header": true,
+            "from": null,
+            "to": "factor value[sequence variant]",
+            "cells": 0,
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[sequence variant]",
+            "from": null,
+            "to": "GFAP p.C294S",
+            "cells": 12,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[sequence variant]",
+            "from": null,
+            "to": "GFAP p.E373K",
+            "cells": 12,
+            "runs": [
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[sequence variant]",
+            "from": null,
+            "to": "GFAP p.R239C",
+            "cells": 12,
+            "runs": [
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[sequence variant]",
+            "from": null,
+            "to": "GFAP p.R79C",
+            "cells": 12,
+            "runs": [
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[sequence variant]",
+            "from": null,
+            "to": "GFAP wild type",
+            "cells": 12,
+            "runs": [
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[treatment]",
+            "header": true,
+            "from": null,
+            "to": "factor value[treatment]",
+            "cells": 0,
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[treatment]",
+            "from": null,
+            "to": "H2O (control), 30 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[treatment]",
+            "from": null,
+            "to": "hydrogen peroxide 1 mM, 30 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[treatment]",
+            "from": null,
+            "to": "hypochlorous acid 50 uM, 15 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[treatment]",
+            "from": null,
+            "to": "peroxynitrous acid 0.5 mM, 15 min",
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[genetic modification]",
+            "header": true,
+            "from": "characteristics[genetic modification]",
+            "to": null,
+            "cells": 0,
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[genetic modification]",
+            "from": "GFAP p.C294S",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[genetic modification]",
+            "from": "GFAP p.E373K",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[genetic modification]",
+            "from": "GFAP p.R239C",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[genetic modification]",
+            "from": "GFAP p.R79C",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[genetic modification]",
+            "from": "GFAP wild type",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "characteristics[compound]",
+            "header": true,
+            "from": "characteristics[compound]",
+            "to": null,
+            "cells": 0,
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[compound]",
+            "from": "H2O (control), 30 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[compound]",
+            "from": "hydrogen peroxide 1 mM, 30 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[compound]",
+            "from": "hypochlorous acid 50 uM, 15 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "characteristics[compound]",
+            "from": "peroxynitrous acid 0.5 mM, 15 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[genetic modification]",
+            "header": true,
+            "from": "factor value[genetic modification]",
+            "to": null,
+            "cells": 0,
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[genetic modification]",
+            "from": "GFAP p.C294S",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[genetic modification]",
+            "from": "GFAP p.E373K",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[genetic modification]",
+            "from": "GFAP p.R239C",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[genetic modification]",
+            "from": "GFAP p.R79C",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[genetic modification]",
+            "from": "GFAP wild type",
+            "to": null,
+            "cells": 12,
+            "runs": [
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "sequence-variant-column"
+            }
+          },
+          {
+            "column": "factor value[compound]",
+            "header": true,
+            "from": "factor value[compound]",
+            "to": null,
+            "cells": 0,
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[compound]",
+            "from": "H2O (control), 30 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_control_GA7_01_26568.d.zip",
+              "GFAP_C294S_control_GA8_01_26569.d.zip",
+              "GFAP_C294S_control_GB1_01_26570.d.zip",
+              "GFAP_E373K_control_GD1_01_26592.d.zip",
+              "GFAP_E373K_control_GD2_01_26593.d.zip",
+              "GFAP_E373K_control_GD3_01_26594.d.zip",
+              "GFAP_R239C_control_GB5_01_26576.d.zip",
+              "GFAP_R239C_control_GB6_01_26577.d.zip",
+              "GFAP_R239C_control_GB7_01_26578.d.zip",
+              "GFAP_R79C_control_GC3_01_26584.d.zip",
+              "GFAP_R79C_control_GC4_01_26585.d.zip",
+              "GFAP_R79C_control_GC5_01_26586.d.zip",
+              "GFAP_WT_control_GA1_01_26560.d.zip",
+              "GFAP_WT_control_GA2_01_26561.d.zip",
+              "GFAP_WT_control_GA3_01_26562.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[compound]",
+            "from": "hydrogen peroxide 1 mM, 30 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_H2O2_GB2_01_26572.d.zip",
+              "GFAP_C294S_H2O2_GB3_01_26573.d.zip",
+              "GFAP_C294S_H2O2_GB4_01_26574.d.zip",
+              "GFAP_E373K_H2O2_GD4_01_26596.d.zip",
+              "GFAP_E373K_H2O2_GD5_01_26597.d.zip",
+              "GFAP_E373K_H2O2_GD6_01_26598.d.zip",
+              "GFAP_R239C_H2O2_GB8_01_26580.d.zip",
+              "GFAP_R239C_H2O2_GC1_01_26581.d.zip",
+              "GFAP_R239C_H2O2_GC2_01_26582.d.zip",
+              "GFAP_R79C_H2O2_GC6_01_26588.d.zip",
+              "GFAP_R79C_H2O2_GC7_01_26589.d.zip",
+              "GFAP_R79C_H2O2_GC8_01_26590.d.zip",
+              "GFAP_WT_H2O2_GA4_01_26564.d.zip",
+              "GFAP_WT_H2O2_GA5_01_26565.d.zip",
+              "GFAP_WT_H2O2_GA6_01_26566.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[compound]",
+            "from": "hypochlorous acid 50 uM, 15 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_HOCl_GE5_01_26610.d.zip",
+              "GFAP_C294S_HOCl_GE6_01_26611.d.zip",
+              "GFAP_C294S_HOCl_GE7_01_26612.d.zip",
+              "GFAP_E373K_HOCl_BB7_01_26638.d.zip",
+              "GFAP_E373K_HOCl_BB8_01_26639.d.zip",
+              "GFAP_E373K_HOCl_BC1_01_26640.d.zip",
+              "GFAP_R239C_HOCl_BA3_01_26618.d.zip",
+              "GFAP_R239C_HOCl_BA4_01_26619.d.zip",
+              "GFAP_R239C_HOCl_BA5_01_26620.d.zip",
+              "GFAP_R79C_HOCl_BB1_01_26626.d.zip",
+              "GFAP_R79C_HOCl_BB2_01_26627.d.zip",
+              "GFAP_R79C_HOCl_BB3_01_26628.d.zip",
+              "GFAP_WT_HOCl_GD7_01_26602.d.zip",
+              "GFAP_WT_HOCl_GD8_01_26603.d.zip",
+              "GFAP_WT_HOCl_GE1_01_26604.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          },
+          {
+            "column": "factor value[compound]",
+            "from": "peroxynitrous acid 0.5 mM, 15 min",
+            "to": null,
+            "cells": 15,
+            "runs": [
+              "GFAP_C294S_ONOOH_BA1_01_26615.d.zip",
+              "GFAP_C294S_ONOOH_BA2_01_26616.d.zip",
+              "GFAP_C294S_ONOOH_GE8_01_26614.d.zip",
+              "GFAP_E373K_ONOOH_BC2_01_26642.d.zip",
+              "GFAP_E373K_ONOOH_BC3_01_26643.d.zip",
+              "GFAP_E373K_ONOOH_BC4_01_26644.d.zip",
+              "GFAP_R239C_ONOOH_BA6_01_26622.d.zip",
+              "GFAP_R239C_ONOOH_BA7_01_26623.d.zip",
+              "GFAP_R239C_ONOOH_BA8_01_26624.d.zip",
+              "GFAP_R79C_ONOOH_BB4_01_26630.d.zip",
+              "GFAP_R79C_ONOOH_BB5_01_26631.d.zip",
+              "GFAP_R79C_ONOOH_BB6_01_26632.d.zip",
+              "GFAP_WT_ONOOH_GE2_01_26606.d.zip",
+              "GFAP_WT_ONOOH_GE3_01_26607.d.zip",
+              "GFAP_WT_ONOOH_GE4_01_26608.d.zip"
+            ],
+            "reason": {
+              "claim": "treatment-column"
+            }
+          }
+        ]
+      },
+      "note": "clinical_columns_without_template: rename compound -> treatment (sample-metadata) and genetic modification -> sequence variant (SO:0001060, custom); in-vitro recombinant-protein study, clinical-metadata not declared; no values changed"
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T15:50:50Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "13c6d5b806fb55639e959a49b09912910bc6ff0826315092f51475716bc137b9",
+      "sha256_after": "13c6d5b806fb55639e959a49b09912910bc6ff0826315092f51475716bc137b9",
+      "evidence_sha256": "4f524eaefb30d06c0a94c3903ca7bc2035ac85e16a1b4b40f94cecb3ee17e2c9",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "5e13f7f7721485b90d2102aa6141d31d8d038c4c8bd634475da889ef8e72727d",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "naming",
+            "location": "characteristics[sequence variant], factor value[sequence variant]",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "ontology",
+            "location": "characteristics[treatment] all rows",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "pre-existing",
+            "location": "comment[modification parameters] cols 31, 33-36",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "artifact": "PXD069155.sdrf.tsv",
+  "dataset": "PXD069155",
+  "sources": [
+    {
+      "id": "sdrf-terms",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/TERMS.tsv"
+    },
+    {
+      "id": "sample-metadata-template",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/sdrf-templates/sample-metadata/1.0.0/sample-metadata.yaml (characteristics[treatment], EFO:0000727; inherited by ms-proteomics)"
+    },
+    {
+      "id": "sdrf-readme-extending-templates",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc (Extending Templates)"
+    },
+    {
+      "id": "so-sequence-variant",
+      "kind": "ontology",
+      "location": "http://purl.obolibrary.org/obo/SO_0001060"
+    },
+    {
+      "id": "pride-project",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD069155 (project description; sample processing protocol)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "treatment-column",
+      "location": "characteristics[treatment] and factor value[treatment] (renamed from characteristics[compound] / factor value[compound]), all 60 rows",
+      "value": "header rename only; values unchanged, e.g. hydrogen peroxide 1 mM, 30 min",
+      "source_ids": ["sdrf-terms", "sample-metadata-template", "pride-project"],
+      "evidence": "The column holds the in-vitro oxidant exposure (H2O2, HOCl, ONOOH or H2O control, with concentration and time) applied to purified recombinant GFAP, per the PRIDE sample processing protocol. TERMS.tsv reserves characteristics[compound] to clinical-metadata, a template for clinical study samples that does not describe this in-vitro study. characteristics[treatment] ('Treatment or perturbation applied to the sample (drug, stimulus, environmental stress)') is defined by sample-metadata, which ms-proteomics (the declared template) extends, so it is licensed without a new template."
+    },
+    {
+      "id": "sequence-variant-column",
+      "location": "characteristics[sequence variant] and factor value[sequence variant] (renamed from characteristics[genetic modification] / factor value[genetic modification]), all 60 rows",
+      "value": "header rename only; values unchanged, e.g. GFAP p.R79C, GFAP wild type",
+      "source_ids": ["sdrf-terms", "sdrf-readme-extending-templates", "so-sequence-variant", "pride-project"],
+      "evidence": "The column holds the amino-acid sequence variant of the recombinant GFAP analyte (wild type, Alexander-disease mutants R79C, R239C, E373K, and C294S), not a method of genetic modification (knockout, knockdown, overexpression, transduction) applied to a sample. TERMS.tsv reserves genetic modification (and genotype) to clinical-metadata (genotype also single-cell, invertebrates), none of which fits. No term licensed by base, sample-metadata or ms-proteomics describes a protein sequence variant. README 'Extending Templates' allows custom characteristics columns named by a valid ontology term; 'sequence variant' is SO:0001060 (exact synonym of sequence_variant, not obsolete) and is in no TERMS.tsv usage."
+    }
+  ],
+  "limitations": [
+    "characteristics[treatment] values are free text (oxidant, concentration, time), so the sample-metadata ontology check (NCIT/EFO, warning level) reports 4 warnings; the same values drew the same warnings under clinical-metadata's compound check. Values were not rewritten.",
+    "characteristics[sequence variant] is a custom column: no template defines it, so no validator checks its values.",
+    "C294S is not named in the PRIDE description; it comes from the file names (unchanged from the published file)."
+  ],
+  "artifact_sha256": "13c6d5b806fb55639e959a49b09912910bc6ff0826315092f51475716bc137b9"
+}
