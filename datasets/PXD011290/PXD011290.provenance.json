@@ -156,6 +156,162 @@
         "findings": []
       },
       "note": "Checks of the change without the producer's ledger or cell-line table: only sdrf version (432), sdrf template (432) and age cells (0 reformatted, 0 filled) changed; each template keeps its name, ms-proteomics at v2.0.0; reformatted ages are the same age; filled ages equal the Cellosaurus age of the line identified from the published row; validate-sdrf adds no error."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T16:18:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "31bef82a7c3cf256944a3dd679ae0f5c45097e5351ae04a14dbcdb01a9e52bc7",
+      "sha256_after": "3dd37ba36c7d2629019cdd070a570b87ffba25ecce1bdddd133333bb652cdfb6",
+      "evidence_sha256": "1c95c57c22cb4d27546b9ce140b31b3fd9462cdd85b0f39bf10b0b73509ecc57",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 432,
+        "runs": [
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_1.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_10.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_11.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_12.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_13.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_14.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_15.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_16.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_17.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_2.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_3.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_4.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_5.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_6.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_7.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_8.raw",
+          "20170612_Qex3_2umCOL_25cm_SL_TMT_CYTO_1MIN_9.raw",
+          "20170615_IU_1_TMT1HOURCYTOTIO2.raw",
+          "20170615_IU_1_TMT1HOURNUCLTIO2.raw",
+          "20170615_IU_1_TMT1MINCYTOTIO2.raw",
+          "20170615_IU_1_TMT1MINNUCLTIO2.raw",
+          "20170617_IU_1_TMT1HOURCYTO_1.raw",
+          "20170617_IU_1_TMT1HOURCYTO_10.raw",
+          "20170617_IU_1_TMT1HOURCYTO_11.raw",
+          "20170617_IU_1_TMT1HOURCYTO_12.raw",
+          "20170617_IU_1_TMT1HOURCYTO_13.raw",
+          "20170617_IU_1_TMT1HOURCYTO_14.raw",
+          "20170617_IU_1_TMT1HOURCYTO_15.raw",
+          "20170617_IU_1_TMT1HOURCYTO_16.raw",
+          "20170617_IU_1_TMT1HOURCYTO_17.raw",
+          "20170617_IU_1_TMT1HOURCYTO_2.raw",
+          "20170617_IU_1_TMT1HOURCYTO_3.raw",
+          "20170617_IU_1_TMT1HOURCYTO_4.raw",
+          "20170617_IU_1_TMT1HOURCYTO_5.raw",
+          "20170617_IU_1_TMT1HOURCYTO_6.raw",
+          "20170617_IU_1_TMT1HOURCYTO_7.raw",
+          "20170617_IU_1_TMT1HOURCYTO_8.raw",
+          "20170617_IU_1_TMT1HOURCYTO_9.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_1.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_10.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_11.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_12.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_13.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_14.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_15.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_16.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_17.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_2.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_3.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_4.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_5.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_6.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_7.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_8.raw",
+          "20170627_IU_1MINTMTNUCLESPERM_9.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_1.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_10.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_11.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_12.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_13.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_14.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_15.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_16.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_17.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_2.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_3.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_4.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_5.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_6.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_7.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_8.raw",
+          "20170711_Qex3_2umCOL_25cm_MP_TMT_NUCL_1hr_9.raw"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "template-clinical-metadata",
+              "note": "declare the clinical-metadata template that TERMS.tsv requires for the clinical-only column already present (factor value[compound]); no values changed"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 432,
+            "reason": {
+              "claim": "template-clinical-metadata",
+              "note": "declare the clinical-metadata template that TERMS.tsv requires for the clinical-only column already present (factor value[compound]); no values changed"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T16:27:47Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "3dd37ba36c7d2629019cdd070a570b87ffba25ecce1bdddd133333bb652cdfb6",
+      "sha256_after": "3dd37ba36c7d2629019cdd070a570b87ffba25ecce1bdddd133333bb652cdfb6",
+      "evidence_sha256": "1c95c57c22cb4d27546b9ce140b31b3fd9462cdd85b0f39bf10b0b73509ecc57",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "73b67477d31b50794bcf65a4175adfe32a2ab74a980f6877a573f481ec96f163",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "design",
+            "location": "source name x comment[label] x comment[fraction identifier]",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "completeness",
+            "location": "factor value[compound], factor value[time], factor value[cellular fraction]",
+            "resolution": "open"
+          }
+        ]
+      }
     }
   ]
 }
