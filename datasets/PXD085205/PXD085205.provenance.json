@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "dataset": "PXD085205",
+  "artifact": "PXD085205.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "import",
+      "recorded_at": "2027-01-02T16:01:24Z",
+      "actor": {
+        "kind": "pipeline",
+        "name": "bigbio-proteomics-sample-metadata",
+        "role": "maintainer"
+      },
+      "sha256_before": null,
+      "sha256_after": "a7e3229931d7fd0607a0bd5b37a63db98b8e2d003f8b31765e8e7fe906e4c919",
+      "note": "the published SDRF on BigBio main (datasets/PXD085205), before declaring clinical-metadata"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-02T16:01:24Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-agentic-annotator",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "producer"
+      },
+      "sha256_before": "a7e3229931d7fd0607a0bd5b37a63db98b8e2d003f8b31765e8e7fe906e4c919",
+      "sha256_after": "7c539b94ac3322d8c936c4e36c3c175f0876d8d9fbe0dc95e39ed38f21ff389c",
+      "evidence_sha256": "3c8190230383e750ed314da9d122764359d08256ec6879e3eb6b7db91d102ad0",
+      "changes": {
+        "columns": [
+          "comment[sdrf template]"
+        ],
+        "cells_changed": 512,
+        "runs": [
+          "Eclipse_230113_FAIMS_09.raw",
+          "Eclipse_230113_FAIMS_10.raw",
+          "Eclipse_230113_FAIMS_11.raw",
+          "Eclipse_230113_FAIMS_12.raw",
+          "Eclipse_230113_FAIMS_13.raw",
+          "Eclipse_230113_FAIMS_14.raw",
+          "Eclipse_230113_FAIMS_15.raw",
+          "Eclipse_230113_FAIMS_16.raw",
+          "Eclipse_230113_FAIMS_17.raw",
+          "Eclipse_230113_FAIMS_18.raw",
+          "Eclipse_230113_FAIMS_19.raw",
+          "Eclipse_230113_FAIMS_23.raw",
+          "Eclipse_230113_FAIMS_25.raw",
+          "Eclipse_230113_FAIMS_26.raw",
+          "Eclipse_230113_FAIMS_27.raw",
+          "Eclipse_230113_FAIMS_28.raw",
+          "Eclipse_230123_FAIMS_09.raw",
+          "Eclipse_230123_FAIMS_10.raw",
+          "Eclipse_230123_FAIMS_11.raw",
+          "Eclipse_230123_FAIMS_12.raw",
+          "Eclipse_230123_FAIMS_13.raw",
+          "Eclipse_230123_FAIMS_14.raw",
+          "Eclipse_230123_FAIMS_15.raw",
+          "Eclipse_230123_FAIMS_19.raw",
+          "Eclipse_230123_FAIMS_20.raw",
+          "Eclipse_230123_FAIMS_21.raw",
+          "Eclipse_230123_FAIMS_39.raw",
+          "Eclipse_230123_FAIMS_40.raw",
+          "Eclipse_230123_FAIMS_41.raw",
+          "Eclipse_230123_FAIMS_42.raw",
+          "Eclipse_230123_FAIMS_44.raw",
+          "Eclipse_230123_FAIMS_45.raw"
+        ],
+        "values": [
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "header": true,
+            "from": null,
+            "to": "comment[sdrf template]",
+            "cells": 0,
+            "reason": {
+              "claim": "template-clinical-metadata"
+            }
+          },
+          {
+            "column": "comment[sdrf template]",
+            "occurrence": 2,
+            "from": null,
+            "to": "NT=clinical-metadata;VV=v1.0.0",
+            "cells": 512,
+            "reason": {
+              "claim": "template-clinical-metadata"
+            }
+          }
+        ]
+      },
+      "note": "declare clinical-metadata v1.0.0 (new third comment[sdrf template] column, every row) because characteristics[phenotype] is licensed only by clinical-metadata in TERMS.tsv; no other value changed"
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-02T16:11:39Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-opus-5-5",
+        "role": "reviewer"
+      },
+      "sha256_before": "7c539b94ac3322d8c936c4e36c3c175f0876d8d9fbe0dc95e39ed38f21ff389c",
+      "sha256_after": "7c539b94ac3322d8c936c4e36c3c175f0876d8d9fbe0dc95e39ed38f21ff389c",
+      "evidence_sha256": "3c8190230383e750ed314da9d122764359d08256ec6879e3eb6b7db91d102ad0",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "325f248b07184abc042349869462943d0693891456aecc3438f41897b6e5a448",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "source_evidence",
+            "location": "comment[ms2 mass analyzer] rows 1-512 (pre-existing, out of scope)",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "source_evidence",
+            "location": "characteristics[phenotype] per-channel assignment (pre-existing, out of scope)",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "design",
+            "location": "source name; comment[sample preparation batch] (pre-existing, out of scope)",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

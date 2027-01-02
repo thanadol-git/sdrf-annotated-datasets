@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "artifact": "PXD085205.sdrf.tsv",
+  "dataset": "PXD085205",
+  "sources": [
+    {
+      "id": "sdrf-terms-tsv",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/TERMS.tsv"
+    },
+    {
+      "id": "sdrf-templates-clinical-metadata-1.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/clinical-metadata/1.0.0"
+    },
+    {
+      "id": "pride-PXD085205",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD085205"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-clinical-metadata",
+      "location": "comment[sdrf template] (third occurrence)",
+      "value": "NT=clinical-metadata;VV=v1.0.0",
+      "source_ids": [
+        "sdrf-terms-tsv",
+        "sdrf-templates-clinical-metadata-1.0.0",
+        "pride-PXD085205"
+      ],
+      "evidence": "TERMS.tsv lists clinical-metadata as the only template for characteristics[phenotype], which the SDRF carries on every row (CD177 positive / CD177 negative, the marker-defined neutrophil subsets of eight healthy donors described in the PRIDE record); the template names marker phenotypes such as HER2-positive as its use. clinical-metadata 1.0.0 requires only characteristics[disease] (present, normal) on top of sample-metadata's organism, organism part and biological replicate (all present)."
+    }
+  ],
+  "artifact_sha256": "7c539b94ac3322d8c936c4e36c3c175f0876d8d9fbe0dc95e39ed38f21ff389c"
+}
