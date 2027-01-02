@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "artifact": "PXD077881.sdrf.tsv",
+  "dataset": "PXD077881",
+  "sources": [
+    {
+      "id": "sdrf-terms",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/TERMS.tsv"
+    },
+    {
+      "id": "sdrf-readme-extending-templates",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc (Extending Templates)"
+    },
+    {
+      "id": "obi-specimen",
+      "kind": "ontology",
+      "location": "http://purl.obolibrary.org/obo/OBI_0100051"
+    },
+    {
+      "id": "pride-project",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD077881 (project description, sample and data processing protocols; Pridgeon_Medium-Pellet_report.pg_matrix.tsv)"
+    },
+    {
+      "id": "paper",
+      "kind": "publication",
+      "location": "Koivunotko E, Pridgeon CS, Paasonen L, Harjumaki R. Front Toxicol 2026 8:1768268, doi:10.3389/ftox.2026.1768268, PMID 42388423"
+    }
+  ],
+  "claims": [
+    {
+      "id": "specimen-column",
+      "location": "characteristics[specimen] and factor value[specimen] (renamed from characteristics[phenotype] / factor value[phenotype]), all 12 rows",
+      "value": "header rename only; values unchanged: conditioned medium (8 runs), cell pellet lysate (4 runs)",
+      "source_ids": [
+        "sdrf-terms",
+        "sdrf-readme-extending-templates",
+        "obi-specimen",
+        "pride-project",
+        "paper"
+      ],
+      "evidence": "The column records which material was collected from the 3D HUVEC/hASC nanofibrillated cellulose cultures for LC-MS: conditioned medium (CM) or cell pellet lysate (the data processing protocol compares 'cell lysates and CM'; the deposited matrix is named Medium-Pellet). That is the specimen collected, not an observable trait of the sample. TERMS.tsv reserves characteristics[phenotype] ('Observable characteristics or traits ...', PATO/EFO) to clinical-metadata, and validating with -t clinical-metadata gives PATO/EFO ontology warnings on both values, so declaring that template would be wrong. No term licensed by the declared templates (ms-proteomics, human, dia-acquisition) describes the collected material (material type is a fixed MAGE-TAB class; sample type is the sample role). README 'Extending Templates' allows custom characteristics columns named by a valid ontology term; 'specimen' is OBI:0100051 ('a material entity that is collected for potential use as an input upon which measurements or observations are performed') and is in no TERMS.tsv usage, so it is reserved to no template."
+    }
+  ],
+  "limitations": [
+    "characteristics[specimen] is a custom column: no template defines it, so no validator checks its free-text values.",
+    "The published SDRF is byte-identical to the submitter SDRF in PRIDE (PXD077881_community_annotated.sdrf.tsv); only the two headers are changed here.",
+    "Not changed: characteristics[material type] is 'organism part' on the conditioned-medium rows and characteristics[cell type] is 'not available' although PRIDE lists HUVEC (CL:0002618) and mesenchymal cells (CL:0000134); these are outside this fix."
+  ],
+  "artifact_sha256": "5180f36a1ab31a098111322e905c13277cab4d758aa13bdff78dce6761340604"
+}
